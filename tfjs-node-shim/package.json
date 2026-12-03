@@ -1,0 +1,6 @@
+{
+  "name": "@tensorflow/tfjs-node",
+  "version": "4.22.0",
+  "description": "Pure-JS shim: routes tfjs-node require to @tensorflow/tfjs",
+  "main": "index.js"
+}

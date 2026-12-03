@@ -1,0 +1,21 @@
+services:
+
+  phone2data:
+    build: .
+    image: ws-filter
+    volumes:
+      - ./data:/app/data
+      - ./server.js:/app/server.js
+      - ./tfjs-node-shim:/app/node_modules/@tensorflow/tfjs-node
+      - ./models:/app/models
+    ports:
+      - "3030:3030"
+    environment:
+      PORT: "3030"
+      DATA_DIR: /app/data
+      PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: "true"
+      PUPPETEER_EXECUTABLE_PATH: /usr/bin/chromium
+    stdin_open: true
+    tty: true
+    command: ["server.js"]
+    restart: unless-stopped

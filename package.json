@@ -1,0 +1,28 @@
+{
+  "name": "ws-filter",
+  "version": "2.0.0",
+  "description": "WhatsApp number filter with local ML (face-api.js) enrichment and web dashboard",
+  "main": "ws-filter.js",
+  "scripts": {
+    "filter": "node ws-filter.js",
+    "dashboard": "node dashboard.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-cpu": "^4.22.0",
+    "@vladmandic/face-api": "^1.7.15",
+    "canvas": "^3.2.3",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "gender-detection": "^0.1.0",
+    "multer": "^2.5.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.8.4",
+    "whatsapp-web.js": "^1.26.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

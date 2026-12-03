@@ -1,0 +1,7 @@
+node_modules/
+data/
+results/
+results-test/
+wa-session/
+.wwebjs_auth/
+*.log
